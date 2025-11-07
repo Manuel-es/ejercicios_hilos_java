@@ -8,9 +8,9 @@ public class Hilos implements Runnable {
 
     @Override
     public void run() {
-        System.out.println("🟢 Iniciando hilo: " + nombre +
-                           " en " + Thread.currentThread().getName());
-        System.out.println("🔴 Finaliza hilo: " + nombre);
+        System.out.println("Iniciando hilo: " + nombre + " en " + Thread.currentThread().getName());
+        
+        System.out.println("Finaliza hilo: " + nombre);
     }
 }
 
